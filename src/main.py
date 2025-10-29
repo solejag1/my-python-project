@@ -13,3 +13,4 @@ if __name__ == "__main__":
     main()
 print('Изменение в конфликтующей ветке')
 print('Изменение в main ветке')
+print('Change from conflict branch')
