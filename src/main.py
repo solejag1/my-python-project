@@ -20,3 +20,4 @@ print('Change from conflict branch')
 print('Change from main branch')
 print('Change from conflict branch')
 >>>>>>> conflict-test
+print('Change from conflict branch')
