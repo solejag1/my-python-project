@@ -1,0 +1,36 @@
+name: solejag1 Python CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    name: Code Quality Check
+    
+    steps:
+    - uses: actions/checkout@v3
+      
+    - name: Set up Python
+      uses: actions/setup-python@v3
+      with:
+        python-version: "3.10"
+        
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install flake8
+        
+    - name: Check code quality
+      run: |
+        echo "🔍 Checking code quality for solejag1..."
+        flake8 src/ --count --statistics --max-line-length=120
+        
+    - name: Run tests
+      run: |
+        echo "✅ solejag1: Basic import test..."
+        python -c "import src.main; print('Import successful')"
+        python src/main.py
