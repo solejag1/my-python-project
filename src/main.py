@@ -1,5 +1,5 @@
 def greeting():
-    return "Привет! Это проект Тарасова Вадима"
+    return "Привет! Это проект  Кучерова Олега"
 
 def calculate(a, b):
     return a + b
@@ -11,4 +11,12 @@ def main():
 
 if __name__ == "__main__":
     main()
+<<<<<<< HEAD
 print('Change from main branch')
+=======
+print('Изменение в конфликтующей ветке')
+print('Изменение в main ветке')
+print('Change from conflict branch')
+print('Change from main branch')
+print('Change from conflict branch')
+>>>>>>> conflict-test
